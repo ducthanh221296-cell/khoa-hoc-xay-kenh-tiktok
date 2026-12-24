@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoàng Đức Thành | Tư Vấn 1-1 & Khóa Học 17 Ngày Xây Kênh TikTok Bán Hàng</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font chữ Inter hỗ trợ tiếng Việt đẹp -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        tiktok: {
+                            red: '#FE2C55',
+                            redHover: '#E02449',
+                            cyan: '#25F4EE',
+                            cyanDark: '#00C2BC',
+                            dark: '#161823',
+                            black: '#010101',
+                        },
+                        brand: {
+                            50: '#fff0f3',
+                            100: '#ffe0e6',
+                            500: '#FE2C55',
+                            600: '#FE2C55',
+                            700: '#E02449',
+                        },
+                        dark: {
+                            800: '#1f2232',
+                            900: '#161823',
+                            950: '#010101',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Hiệu ứng bóng kép đặc trưng thương hiệu TikTok */
+        .tiktok-shadow {
+            box-shadow: -3px -3px 0px #25F4EE, 3px 3px 0px #FE2C55;
+        }
+        .tiktok-text-shadow {
+            text-shadow: -2px 0px 0px rgba(37, 244, 238, 0.8), 2px 0px 0px rgba(254, 44, 85, 0.8);
+        }
+        /* Tùy chỉnh hiệu ứng chuyển động mượt cho Accordion */
+        .accordion-content {
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        .accordion-content.open {
+            opacity: 1;
+        }
+        .toast-enter {
+            animation: slideUp 0.3s ease-out forwards;
+        }
+        @keyframes slideUp {
+            from { transform: translate(-50%, 20px); opacity: 0; }
+            to { transform: translate(-50%, 0); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Thông báo Toast (thay thế alert) -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-dark-900 text-white px-5 py-3 rounded-xl shadow-2xl items-center gap-3 border border-slate-700">
+        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span id="toast-message" class="text-sm font-medium">Đã sao chép!</span>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 rounded-xl bg-dark-900 text-white flex items-center justify-center font-bold text-lg shadow-sm group-hover:scale-105 transition-transform tiktok-shadow">
+                    <i class="fa-brands fa-tiktok text-base"></i>
+                </div>
+                <div class="leading-tight">
+                    <span class="block font-bold text-dark-900 text-sm sm:text-base">Hoàng Đức Thành</span>
+                    <span class="block text-[11px] text-slate-500 font-medium">Xây Kênh & Thương Hiệu Cá Nhân</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#tu-van" class="hover:text-brand-600 transition-colors">Tư vấn 1-1</a>
+                <a href="#khoa-hoc" class="hover:text-brand-600 transition-colors">Khóa học 17 ngày</a>
+                <a href="#lo-trinh" class="hover:text-brand-600 transition-colors">Lộ trình học</a>
+                <a href="#giang-vien" class="hover:text-brand-600 transition-colors">Về tôi</a>
+                <a href="#dang-ky" class="bg-dark-900 hover:bg-brand-600 text-white px-4 py-2 rounded-xl transition-all shadow-sm">
+                    Đăng ký ngay
+                </a>
+            </nav>
+
+            <!-- Mobile CTA -->
+            <a href="#dang-ky" class="md:hidden bg-brand-600 text-white text-xs font-semibold px-3.5 py-2 rounded-lg shadow-sm">
+                Đăng ký
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-dark-950 text-white overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Hiệu ứng nền trang trí -->
+        <div class="absolute top-0 left-1/4 w-[500px] h-[350px] bg-tiktok-cyan/15 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute bottom-0 right-1/4 w-[500px] h-[350px] bg-tiktok-red/20 blur-[120px] rounded-full pointer-events-none"></div>
+
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+            <!-- Cột chữ (Ngắn gọn, súc tích) -->
+            <div class="lg:col-span-7 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-tiktok-cyan/40 text-xs sm:text-sm font-medium text-tiktok-cyan mb-6 backdrop-blur-sm">
+                    <span class="w-2 h-2 rounded-full bg-tiktok-red animate-pulse"></span>
+                    Xây kênh từ số 0 bằng cảm xúc thật 🎬
+                </div>
+                
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] mb-5">
+                    Đừng Đăng Quảng Cáo.<br />
+                    Hãy Xây Dựng <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#25F4EE] via-white to-[#FE2C55]">"Nền Kinh Tế Người Hâm Mộ"</span>
+                </h1>
+                
+                <p class="text-slate-300 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                    Khách hàng mua vì <strong>yêu mến con người bạn</strong>, không phải vì lời chào mời. Chọn lộ trình phù hợp với bạn ngay hôm nay:
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                    <a href="#tu-van" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white text-dark-900 font-bold hover:bg-slate-100 transition-all shadow-lg flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-phone-volume text-tiktok-cyanDark"></i>
+                        Tư vấn 1-1 (183k)
+                    </a>
+                    <a href="#khoa-hoc" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-tiktok-red text-white font-bold hover:bg-tiktok-redHover transition-all shadow-lg shadow-tiktok-red/30 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Khóa học 17 ngày (1.780k)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Cột hình ảnh (Sinh động, đậm chất Creator) -->
+            <div class="lg:col-span-5 relative flex justify-center">
+                <div class="relative w-64 sm:w-72">
+                    <!-- Khung ảnh giả lập màn hình quay TikTok -->
+                    <div class="rounded-3xl overflow-hidden border-2 border-slate-700/80 bg-slate-900 tiktok-shadow relative">
+                        <img src="https://placehold.co/450x680/1e293b/25F4EE?text=Anh+Chan+Dung\nHoang+Duc+Thanh\n(Thay+anh+that)" 
+                             alt="Hoàng Đức Thành quay TikTok" 
+                             class="w-full h-[380px] sm:h-[420px] object-cover">
+                        <!-- Giao diện tương tác TikTok giả lập -->
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-4">
+                            <div class="flex items-end justify-between">
+                                <div class="text-left">
+                                    <p class="font-bold text-sm text-white flex items-center gap-1">@hoangducthanh <i class="fa-solid fa-circle-check text-tiktok-cyan text-xs"></i></p>
+                                    <p class="text-xs text-slate-200 mt-1 line-clamp-2">Đi chậm lại một chút thực ra lại là đi nhanh hơn... 💡</p>
+                                </div>
+                                <div class="flex flex-col items-center gap-3 text-white text-xs">
+                                    <div class="flex flex-col items-center"><i class="fa-solid fa-heart text-tiktok-red text-xl drop-shadow"></i><span>12.4k</span></div>
+                                    <div class="flex flex-col items-center"><i class="fa-solid fa-comment-dots text-xl drop-shadow"></i><span>482</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thẻ cảm xúc nổi bên trái -->
+                    <div class="hidden sm:flex items-center gap-2.5 bg-white text-dark-900 px-3.5 py-2.5 rounded-2xl shadow-xl absolute -left-10 top-12 border border-slate-100">
+                        <span class="text-xl">☕</span>
+                        <div class="text-left leading-tight">
+                            <span class="block text-xs font-extrabold">Gần gũi & Thật</span>
+                            <span class="block text-[10px] text-slate-500">Không diễn gượng gạo</span>
+                        </div>
+                    </div>
+
+                    <!-- Thẻ cảm xúc nổi bên phải -->
+                    <div class="hidden sm:flex items-center gap-2.5 bg-white text-dark-900 px-3.5 py-2.5 rounded-2xl shadow-xl absolute -right-8 bottom-24 border border-slate-100">
+                        <span class="text-xl">📱</span>
+                        <div class="text-left leading-tight">
+                            <span class="block text-xs font-extrabold">Chỉ cần điện thoại</span>
+                            <span class="block text-[10px] text-slate-500">Quay dựng đơn giản</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- So sánh 2 giải pháp (Quick Overview Cards) -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 -mt-10 relative z-10 mb-20">
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- Card Gói Tư Vấn -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-200 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between gap-4 mb-4">
+                        <span class="px-3 py-1 rounded-full bg-[#25F4EE]/15 text-[#008f8a] text-xs font-bold uppercase tracking-wide">Giải quyết nhanh</span>
+                        <span class="text-2xl font-extrabold text-dark-900">183.000đ</span>
+                    </div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-dark-900 mb-2">Gói Tư Vấn 1-1: Khám Kênh & Định Hướng</h2>
+                    <p class="text-slate-600 text-sm mb-6">Phù hợp nếu bạn đang bí hướng đi, kênh ít view, không ra đơn và cần chuyên gia bắt bệnh trực tiếp qua Zalo.</p>
+                    <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Thời lượng: <strong>30 phút gọi Zalo 1-1</strong></li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Bắt bệnh trực tiếp kênh đang xây</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Vạch chiến lược 1 - 3 - 6 tháng tới</li>
+                    </ul>
+                </div>
+                <a href="#tu-van" class="w-full py-3 rounded-xl border-2 border-dark-900 text-dark-900 font-bold text-center hover:bg-dark-900 hover:text-white transition-colors">
+                    Xem chi tiết gói tư vấn
+                </a>
+            </div>
+
+            <!-- Card Khóa Học -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-xl border-2 border-brand-500 relative flex flex-col justify-between">
+                <div class="absolute -top-3.5 right-6 bg-brand-600 text-white text-xs font-bold px-3.5 py-1 rounded-full shadow">
+                    Lộ trình toàn diện A-Z
+                </div>
+                <div>
+                    <div class="flex items-center justify-between gap-4 mb-4">
+                        <span class="px-3 py-1 rounded-full bg-rose-50 text-brand-700 text-xs font-bold uppercase tracking-wide">Thực chiến 17 chuyên đề</span>
+                        <div class="text-right">
+                            <span class="text-2xl font-extrabold text-tiktok-red">1.780.000đ</span>
+                        </div>
+                    </div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-dark-900 mb-2">17 Ngày Xây Kênh "TikTok Bán Hàng"</h2>
+                    <p class="text-slate-600 text-sm mb-6">Xây dựng thương hiệu cá nhân từ con số 0. Nắm vững 3 hệ thống: Tài khoản, Kịch bản triệu view & Vận hành.</p>
+                    <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-500 mt-1"></i> Áp dụng cho mọi ngành hàng (Bán lẻ, Spa, BĐS, Affiliate...)</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-500 mt-1"></i> Làm chủ 6 tuyến kịch bản chuyển đổi cao</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-brand-500 mt-1"></i> Hiểu sâu thuật toán & cách tránh bóp tương tác</li>
+                    </ul>
+                </div>
+                <a href="#dang-ky" class="w-full py-3 rounded-xl bg-brand-600 text-white font-bold text-center hover:bg-brand-700 transition-colors shadow-md shadow-brand-600/20">
+                    Đăng ký học ngay
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHI TIẾT GÓI 1: TƯ VẤN 1-1 -->
+    <section id="tu-van" class="py-16 sm:py-20 bg-white border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-blue-600 font-bold text-sm uppercase tracking-wider">Dịch vụ 01</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-dark-900 mt-2 mb-4">Gói Tư Vấn 1-1: Khám Kênh & Định Hướng Chiến Lược</h2>
+                <p class="text-slate-600">Chỉ với 30 phút gọi Zalo trực tiếp, bạn sẽ tháo gỡ hoàn toàn sự mông lung và biết chính xác mình cần làm gì tiếp theo.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Dành cho ai (12 vấn đề) -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200">
+                    <h3 class="text-lg font-bold text-dark-900 mb-5 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-question text-amber-500"></i>
+                        Gói tư vấn này dành cho bạn nếu đang gặp vấn đề:
+                    </h3>
+                    <div class="grid sm:grid-cols-2 gap-3.5 text-sm text-slate-700">
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">01.</span> Chưa từng xây kênh bao giờ</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">02.</span> Đã xây kênh nhưng thất bại</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">03.</span> Chưa biết chọn sản phẩm để bán</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">04.</span> Video không có view hoặc có view không ra đơn</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">05.</span> Chưa biết làm nội dung gì trên kênh</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">06.</span> Chưa biết viết kịch bản chuẩn TikTok</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">07.</span> Chưa biết tạo ra sự khác biệt cho kênh</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">08.</span> Chưa biết quay video đẹp, nét</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">09.</span> Chưa biết dựng video giữ chân người xem</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">10.</span> Chưa hiểu nền tảng và thuật toán TikTok</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">11.</span> Chưa biết chạy quảng cáo hiệu quả</div>
+                        <div class="flex items-start gap-2.5 bg-white p-3 rounded-xl border border-slate-100 shadow-sm"><span class="font-bold text-brand-600">12.</span> Chưa biết cách vận hành 1 kênh TikTok</div>
+                    </div>
+                </div>
+
+                <!-- Tư vấn xong sẽ biết -->
+                <div class="lg:col-span-5 bg-dark-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl">
+                    <h3 class="text-lg font-bold mb-5 flex items-center gap-2 text-emerald-400">
+                        <i class="fa-solid fa-bullseye"></i>
+                        Tư vấn xong, bạn sẽ biết rõ:
+                    </h3>
+                    <ul class="space-y-4 text-sm text-slate-200 mb-8">
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-xs">1</span>
+                            Kênh của mình có thể kiếm tiền bằng cách nào hiệu quả?
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-xs">2</span>
+                            Chọn sản phẩm nào phù hợp để bán?
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-xs">3</span>
+                            Tại sao kênh của bạn lại ít người xem?
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-xs">4</span>
+                            Tại sao kênh có người xem nhưng ra ít đơn?
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-xs">5</span>
+                            Thời điểm này nên làm những dạng nội dung gì?
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 font-bold text-xs">6</span>
+                            Chiến lược cho 1 tháng - 3 tháng - 6 tháng tới là gì?
+                        </li>
+                    </ul>
+
+                    <div class="pt-6 border-t border-slate-700/80 flex items-center justify-between mb-5">
+                        <div>
+                            <span class="block text-xs text-slate-400">Hình thức: Gọi Zalo (30 phút)</span>
+                            <span class="text-2xl font-extrabold text-white">183.000đ</span>
+                        </div>
+                        <a href="#dang-ky" class="px-5 py-2.5 bg-brand-600 hover:bg-brand-500 rounded-xl font-bold text-sm transition-colors shadow-lg">
+                            Đặt lịch ngay
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHI TIẾT KHÓA HỌC 2: 17 NGÀY XÂY KÊNH -->
+    <section id="khoa-hoc" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Dịch vụ 02 • Khóa học chuyên sâu</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-dark-900 mt-2 mb-4">
+                    17 Ngày Xây Kênh "TikTok Bán Hàng" & Thương Hiệu Cá Nhân
+                </h2>
+                <p class="text-slate-600">
+                    Đủ gọn để làm theo từng ngày. Đủ sâu để tự tay xây dựng một kênh có khán giả yêu mến và ra đơn bền vững.
+                </p>
+            </div>
+
+            <!-- Bộ ảnh trực quan (Hơi thở con người & Hậu trường) -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-16">
+                <div class="relative group rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[4/3]">
+                    <img src="https://placehold.co/400x300/161823/25F4EE?text=Anh+1:+Quay+bang\ndien+thoai" alt="Quay video bằng điện thoại" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-2 left-2 right-2 bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-1 rounded-lg">📱 Quay mộc bằng điện thoại</div>
+                </div>
+                <div class="relative group rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[4/3]">
+                    <img src="https://placehold.co/400x300/161823/FE2C55?text=Anh+2:+Viet+kich+ban\nthuc+te" alt="Viết kịch bản" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-2 left-2 right-2 bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-1 rounded-lg">✍️ Kịch bản giàu cảm xúc</div>
+                </div>
+                <div class="relative group rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[4/3]">
+                    <img src="https://placehold.co/400x300/161823/FFFFFF?text=Anh+3:+Tu+van\nhoc+vien+1-1" alt="Tư vấn học viên" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-2 left-2 right-2 bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-1 rounded-lg">💬 Sửa bài trực tiếp qua Zalo</div>
+                </div>
+                <div class="relative group rounded-2xl overflow-hidden shadow-sm border border-slate-200 aspect-[4/3]">
+                    <img src="https://placehold.co/400x300/161823/25F4EE?text=Anh+4:+Phan+hoi\nhoc+vien" alt="Phản hồi học viên" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-2 left-2 right-2 bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium px-2.5 py-1 rounded-lg">❤️ Kết nối người xem thật</div>
+                </div>
+            </div>
+
+            <!-- 4 Cái bẫy thường gặp -->
+            <div class="mb-16">
+                <h3 class="text-xl font-bold text-center text-dark-900 mb-8">Có phải bạn đang mắc kẹt ở một trong những "cái bẫy" này?</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-rose-100 text-brand-600 flex items-center justify-center mb-4 font-bold text-lg">
+                            <i class="fa-solid fa-carrot"></i>
+                        </div>
+                        <h4 class="font-bold text-dark-900 mb-2">Dùng củ cà rốt đi câu cá</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Ngày nào cũng mang sản phẩm, tính năng và lời chào mời ra quay video. Kết quả: 0–200 view vì khán giả lên TikTok để giải trí chứ không phải xem quảng cáo.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4 font-bold text-lg">
+                            <i class="fa-solid fa-hourglass-half"></i>
+                        </div>
+                        <h4 class="font-bold text-dark-900 mb-2">"Ngồi nghĩ 4 tháng"</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Hoang mang không biết nên bán gì, làm nội dung gì, đặt tên và viết bio ra sao, nhìn kênh đối thủ bắt chước theo nhưng vẫn thất bại.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center mb-4 font-bold text-lg">
+                            <i class="fa-solid fa-heart-crack"></i>
+                        </div>
+                        <h4 class="font-bold text-dark-900 mb-2">Thả tim mình, chốt đơn người khác</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Video chia sẻ kiến thức khô khan như bản tin thời sự; khán giả lưu lại nhưng không có cảm xúc với con người bạn.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center mb-4 font-bold text-lg">
+                            <i class="fa-solid fa-dice"></i>
+                        </div>
+                        <h4 class="font-bold text-dark-900 mb-2">Đăng video hên xui</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Không biết tại sao video bị bóp tương tác, không biết đọc chỉ số hay cách kéo khách sang Zalo mà không vi phạm quy tắc.</p>
+                    </div>
+                </div>
+
+                <!-- Sự thật cốt lõi Banner -->
+                <div class="mt-8 bg-gradient-to-r from-dark-900 to-slate-800 text-white p-6 sm:p-8 rounded-2xl text-center shadow-lg">
+                    <p class="text-xs uppercase tracking-widest text-rose-400 font-bold mb-2">Sự thật cốt lõi</p>
+                    <p class="text-lg sm:text-xl font-bold italic leading-relaxed max-w-3xl mx-auto">
+                        "Sản phẩm là để đáp ứng nhu cầu, còn con người (nhân vật) mới là thứ tạo ra sự thiên vị."
+                    </p>
+                    <p class="text-slate-300 text-sm mt-2">Khi 5 người bán cùng một mặt hàng, khách hàng sẽ xuống tiền cho người tạo ra cho họ nhiều sự yêu mến nhất.</p>
+                </div>
+            </div>
+
+            <!-- 3 Hệ thống nền tảng -->
+            <div class="mb-16">
+                <h3 class="text-xl sm:text-2xl font-bold text-center text-dark-900 mb-8">Bạn sẽ được trang bị 3 Hệ thống nền tảng vững chắc</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-2xl border-t-4 border-brand-600 shadow-sm">
+                        <span class="text-xs font-bold text-brand-600 uppercase">Hệ thống 01</span>
+                        <h4 class="text-lg font-bold text-dark-900 mt-1 mb-3">Hệ Thống Tài Khoản</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Chốt đúng định vị thương mại ngay từ người theo dõi đầu tiên, xây dựng hình tượng nhân vật (IP) chân thật và tạo "Siêu ký hiệu" khiến khán giả nhớ mãi không quên.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border-t-4 border-blue-600 shadow-sm">
+                        <span class="text-xs font-bold text-blue-600 uppercase">Hệ thống 02</span>
+                        <h4 class="text-lg font-bold text-dark-900 mt-1 mb-3">Hệ Thống Nội Dung</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Nắm vững tư duy Đường cong cảm xúc và Góc quay cận cảnh bằng ngôn từ. Làm chủ 6 tuyến kịch bản chủ lực, khả năng "mổ xẻ" bất kỳ video triệu view nào.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border-t-4 border-emerald-600 shadow-sm">
+                        <span class="text-xs font-bold text-emerald-600 uppercase">Hệ thống 03</span>
+                        <h4 class="text-lg font-bold text-dark-900 mt-1 mb-3">Hệ Thống Vận Hành</h4>
+                        <p class="text-sm text-slate-600 leading-relaxed">Hiểu rõ quy tắc phễu lưu lượng, cơ chế đua ngựa, cách đọc bảng đo lường "5 Lượng – 4 Tỷ lệ" để tối ưu hóa kênh bền vững.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LỘ TRÌNH 17 BUỔI (Accordion) -->
+            <div id="lo-trinh" class="max-w-4xl mx-auto mb-16">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-dark-900">Lộ Trình Học Chi Tiết 17 Buổi</h3>
+                    <p class="text-slate-600 text-sm mt-2">Nhấn vào từng phần để xem chi tiết nội dung từng buổi học</p>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Phần 1 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <button onclick="toggleAccordion('part1', this)" class="w-full px-6 py-5 flex items-center justify-between text-left font-bold text-dark-900 hover:bg-slate-50 transition-colors">
+                            <span class="flex items-center gap-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-brand-100 text-brand-700 text-xs font-extrabold">PHẦN 1</span>
+                                <span>Hệ Thống Tài Khoản & Định Vị Thương Mại (Buổi 1 – 5)</span>
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300 rotate-180"></i>
+                        </button>
+                        <div id="part1" class="accordion-content open" style="max-height: 1000px;">
+                            <div class="px-6 pb-6 pt-2 space-y-3 border-t border-slate-100 text-sm text-slate-700">
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 1 – Nền kinh tế người hâm mộ:</strong> Phân biệt Kinh tế lưu lượng, Kinh tế thương hiệu và Kinh tế người hâm mộ; ứng dụng ma trận tài khoản cho cả sản phẩm chuẩn hóa và dịch vụ phi chuẩn hóa.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 2 – Định vị thương mại:</strong> 4 con đường kiếm tiền trên TikTok; so sánh mô hình Bán đơn phẩm – Bán theo ngách – Bán tổng hợp; công thức nâng tầm giá trị qua trục Tính năng – Cảm xúc – Tài sản.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 3 – Định vị nội dung:</strong> Tư duy của người xem, Nguyên tắc 3 Có và 6 hướng triển khai nội dung xuyên suốt.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 4 – 8 yếu tố tạo video triệu view:</strong> Kỹ thuật lồng ghép các yếu tố xu hướng (Tương phản ngược đời, Chi phí, Nhóm người cụ thể, Độc lạ, Món ăn/đồ tệ, Hoài niệm, Cái đẹp, Nhân vật hàng đầu).</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 5 – Thiết lập tài khoản & Siêu ký hiệu:</strong> Công thức viết Bio ấm áp, chọn Avatar tự nhiên, 5 hình mẫu nhân vật dễ chuyển đổi và 3 góc độ tạo Siêu ký hiệu (Thị giác, Hành vi, Triết lý).</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phần 2 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <button onclick="toggleAccordion('part2', this)" class="w-full px-6 py-5 flex items-center justify-between text-left font-bold text-dark-900 hover:bg-slate-50 transition-colors">
+                            <span class="flex items-center gap-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-extrabold">PHẦN 2</span>
+                                <span>Hệ Thống Sáng Tạo Nội Dung & Viết Kịch Bản (Buổi 6 – 15)</span>
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="part2" class="accordion-content">
+                            <div class="px-6 pb-6 pt-2 space-y-3 border-t border-slate-100 text-sm text-slate-700">
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 6 – Xây dựng kho chất liệu:</strong> Quy trình 3 bước Tìm – Sắp xếp – Dùng; kỹ thuật công thức hóa từ khóa, dùng từ điển đảo và học hỏi liên ngành.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 7 – Viết kịch bản giàu hình ảnh & cảm xúc:</strong> Nguyên lý "Văn bản hay là một góc quay cận cảnh"; quy tắc dùng động từ/danh từ/lượng từ, phép so sánh, tương phản mạnh – yếu và bài kiểm tra "Bà lão đầu làng nghe có hiểu không?".</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 8 – Kịch bản Khoe quá trình:</strong> Mô hình Toa tàu, kỹ thuật "đắp thịt vào khung xương" và cách cài 2–3 câu móc (Hook) tạo Sự kỳ vọng xuyên suốt video.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 9 – Kịch bản Dạy kiến thức:</strong> 7 cấu trúc kịch bản phổ biến (Giải quyết vấn đề, Gợi ý, Né bẫy, Bóc phốt, Hỏi nhanh – Đáp gọn...), cách tạo Cảm giác thu hoạch và "Quy tắc Em Bé" (dạy học trong sự giải trí).</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 10 – Kịch bản Kể chuyện:</strong> 3 mô hình kể chuyện mang tính marketing (Thành tựu cá nhân, Case study khách hàng, Anh hùng bình dị) với cấu trúc đan xen Nghịch cảnh – Bước ngoặt.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 11 – Kịch bản Nêu quan điểm:</strong> Trở thành "Lãnh tụ cảm xúc" – cho khán giả lý do làm điều họ muốn và cái cớ cho điều họ chưa làm được; cấu trúc Quy nạp & Phản chứng.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 12 – Kịch bản Hài đồng cảm:</strong> 3 công thức tạo tiếng cười tự nhiên (Nói thật nội tâm, So sánh khác biệt, Tái hiện thực tế vs Mạng xã hội).</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 13 – Kịch bản Bán sản phẩm:</strong> Chiến thuật đánh vào 1 bán điểm duy nhất theo 3 nhóm hàng (Giá rẻ, Công năng, Thẩm mỹ) và công thức 4 bước review "đồ tiêu sản".</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 14 – Tạo sự khác biệt cho thương hiệu cá nhân:</strong> Phương pháp thay đổi thành tố (Bối cảnh, Đạo cụ, Thân phận, Thái độ) để làm mới các chủ đề cũ.</div>
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 15 – 4 hình thức thể hiện video ngắn:</strong> So sánh Talking Head, PPT + Lồng tiếng, Video tư liệu + Lồng tiếng, Phim tình huống; thiết kế bảng biểu tăng mật độ thông tin và quy tắc Vùng an toàn.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phần 3 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <button onclick="toggleAccordion('part3', this)" class="w-full px-6 py-5 flex items-center justify-between text-left font-bold text-dark-900 hover:bg-slate-50 transition-colors">
+                            <span class="flex items-center gap-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-700 text-xs font-extrabold">PHẦN 3</span>
+                                <span>Hệ Thống Vận Hành, Thuật Toán & Chuyển Đổi (Buổi 16 – 17)</span>
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-300"></i>
+                        </button>
+                        <div id="part3" class="accordion-content">
+                            <div class="px-6 pb-6 pt-2 space-y-3 border-t border-slate-100 text-sm text-slate-700">
+                                <div class="p-3 rounded-xl bg-slate-50"><strong class="text-dark-900">Buổi 16 & 17 – Quy tắc nền tảng & Thuật toán:</strong> Cơ chế khớp sở thích, phễu lưu lượng, cơ chế đua ngựa (PK cùng thời lượng – cùng ngách); cách nhận diện và xử lý 5 cấp độ tài khoản (tránh 8 nguyên nhân gây "tài khoản thây ma"); quy trình kiểm duyệt máy – thủ công và hướng dẫn chi tiết mở Giỏ hàng affiliate, TikTok Shop, nhận booking quảng cáo.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dành cho ai / Không dành cho ai -->
+            <div class="grid md:grid-cols-2 gap-6 mb-12">
+                <div class="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-6 sm:p-8">
+                    <h4 class="font-bold text-emerald-900 text-lg mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                        Chương trình này DÀNH CHO BẠN nếu:
+                    </h4>
+                    <ul class="space-y-3 text-sm text-emerald-950">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i> Bạn biết tiếp thu. Dù lời phê bình có chạm tự ái, bạn vẫn bỏ qua cái tôi để sửa cho đúng.</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i> Bạn hiểu rằng không có chuyện dễ dàng, nhưng bạn vẫn chấp nhận khó khăn để làm.</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-600 mt-1"></i> Bạn là người mới từ số 0, chủ shop, Affiliate, hoặc chuyên gia/doanh nghiệp làm dịch vụ giá trị cao.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-rose-50/80 border border-rose-200 rounded-2xl p-6 sm:p-8">
+                    <h4 class="font-bold text-rose-900 text-lg mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-xmark text-rose-600"></i>
+                        Chương trình KHÔNG dành cho bạn nếu:
+                    </h4>
+                    <ul class="space-y-3 text-sm text-rose-950">
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-xmark text-rose-600 mt-1"></i> Bạn muốn có kết quả nhanh nhưng không chịu làm nhiều video.</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-xmark text-rose-600 mt-1"></i> Bạn đang hy vọng có một bí kíp "một bước thành công" mà chẳng cần cố gắng.</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-xmark text-rose-600 mt-1"></i> Bạn không chấp nhận được việc bị người khác chỉ ra lỗi sai.</li>
+                        <li class="flex items-start gap-2.5"><i class="fa-solid fa-xmark text-rose-600 mt-1"></i> Bạn làm việc không đều đặn, hôm đăng hôm không.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Về người chia sẻ -->
+    <section id="giang-vien" class="py-16 sm:py-20 bg-white border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 grid md:grid-cols-12 gap-8 items-center">
+                <div class="md:col-span-4 text-center">
+                    <img src="https://placehold.co/400x400/0f172a/ffffff?text=Hoang+Duc+Thanh" 
+                         alt="Hoàng Đức Thành" 
+                         class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl object-cover mx-auto shadow-lg border-4 border-white">
+                    <h3 class="text-xl font-extrabold text-dark-900 mt-4">Hoàng Đức Thành</h3>
+                    <p class="text-xs font-semibold text-brand-600 uppercase tracking-wider mt-1">Chuyên gia Xây kênh & THCN</p>
+                </div>
+                <div class="md:col-span-8 space-y-4">
+                    <span class="text-brand-600 font-bold text-sm uppercase tracking-wider">Về người chia sẻ</span>
+                    <div class="space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                        <p class="flex items-start gap-3">
+                            <i class="fa-solid fa-award text-brand-600 mt-1.5 shrink-0"></i>
+                            <span><strong>Hơn 8 năm kinh nghiệm thực chiến</strong> trong ngành truyền thông mới, sản xuất video ngắn từ năm 2018 và xây dựng hệ thống thương hiệu cá nhân từ năm 2023.</span>
+                        </p>
+                        <p class="flex items-start gap-3">
+                            <i class="fa-solid fa-chalkboard-user text-brand-600 mt-1.5 shrink-0"></i>
+                            <span><strong>Nền tảng Sư phạm bài bản:</strong> Chuyên ngành sư phạm giúp mọi kiến thức phức tạp về thuật toán, tâm lý hành vi và kỹ thuật điện ảnh được hệ thống hóa đơn giản, dễ hiểu đến mức <em>"bà lão ở đầu làng nghe cũng hiểu được"</em>.</span>
+                        </p>
+                        <p class="flex items-start gap-3">
+                            <i class="fa-solid fa-compass text-brand-600 mt-1.5 shrink-0"></i>
+                            <span><strong>Triết lý đào tạo thực tế:</strong> Không thổi phồng kết quả, không dạy mẹo lách luật. Tập trung rèn luyện tư duy nền tảng với phương châm:</span>
+                        </p>
+                    </div>
+                    <blockquote class="bg-white p-4 rounded-xl border-l-4 border-brand-600 text-dark-900 font-bold italic text-sm sm:text-base shadow-sm">
+                        "Tập trung làm tốt từng việc nhỏ — đi chậm lại một chút thực ra lại là đi nhanh hơn."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-center text-dark-900 mb-8">Câu Hỏi Thường Gặp</h2>
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-bold text-dark-900 mb-2 flex items-start gap-2">
+                        <span class="text-brand-600">Q1.</span> Tôi chưa từng quay phim hay dựng video bao giờ, không có máy ảnh chuyên nghiệp thì có học được không?
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed pl-7">
+                        Hoàn toàn được. Khóa học thiết kế cho người bình thường bắt đầu từ con số 0. Bạn chỉ cần một chiếc điện thoại thông minh (từ iPhone 11 hoặc Android tầm trung trở lên) và ứng dụng CapCut. Khóa học hướng dẫn bạn tận dụng bối cảnh đời sống và ánh sáng tự nhiên trước khi cần mua bất kỳ thiết bị nào.
+                    </p>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                    <h3 class="font-bold text-dark-900 mb-2 flex items-start gap-2">
+                        <span class="text-brand-600">Q2.</span> Tôi chưa có sản phẩm riêng thì tham gia khóa học có kiếm được tiền không?
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed pl-7">
+                        Có. Trong chuyên đề Định vị thương mại và Quy tắc nền tảng, bạn sẽ được hướng dẫn chi tiết cách bắt đầu với mô hình tiếp thị liên kết (Affiliate) bằng cách chọn một sản phẩm ngách, không cần ôm hàng, không tốn vốn nhập hàng mà vẫn tạo ra doanh thu ngay từ những người theo dõi đầu tiên.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KHU VỰC ĐĂNG KÝ & THANH TOÁN -->
+    <section id="dang-ky" class="py-16 sm:py-24 bg-dark-950 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-600/15 blur-[130px] rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl sm:text-4xl font-extrabold mb-3">
+                    Sẵn Sàng Biến Kênh TikTok Thành Tài Sản Tạo Doanh Thu Bền Vững?
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Đừng để 4 tháng tiếp theo trôi qua chỉ để ngồi suy nghĩ. Bắt đầu từ những bước nhỏ đúng phương pháp ngay hôm nay.
+                </p>
+            </div>
+
+            <div class="bg-white text-dark-900 rounded-3xl p-6 sm:p-10 shadow-2xl grid md:grid-cols-2 gap-8 items-center">
+                <!-- Chọn gói -->
+                <div class="space-y-4">
+                    <h3 class="font-extrabold text-xl mb-4">Thông Tin Chuyển Khoản</h3>
+                    
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between">
+                        <div>
+                            <span class="block text-xs font-semibold text-slate-500 uppercase">Gói Tư Vấn 1-1 (30 phút)</span>
+                            <span class="text-lg font-extrabold text-dark-900">183.000đ</span>
+                        </div>
+                        <span class="px-2.5 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-lg">Gọi Zalo</span>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200 flex items-center justify-between">
+                        <div>
+                            <span class="block text-xs font-semibold text-brand-700 uppercase">Khóa Học 17 Ngày (Trọn gói)</span>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-lg font-extrabold text-tiktok-red">1.780.000đ</span>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 bg-tiktok-red text-white text-xs font-bold rounded-lg">Trọn bộ A-Z</span>
+                    </div>
+
+                    <p class="text-sm text-slate-600 pt-2">
+                        <i class="fa-solid fa-circle-info text-brand-600 mr-1"></i>
+                        <strong>Cách đăng ký:</strong> Chuyển khoản đúng số tiền gói bạn chọn, sau đó chụp màn hình gửi qua Zalo cho mình để được xác nhận ngay nhé!
+                    </p>
+                </div>
+
+                <!-- Chi tiết ngân hàng -->
+                <div class="bg-slate-900 text-white rounded-2xl p-6 space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+                        <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Ngân hàng quốc tế</span>
+                        <span class="font-extrabold text-amber-400 tracking-wide">VIB</span>
+                    </div>
+                    
+                    <div>
+                        <span class="block text-xs text-slate-400 mb-1">Chủ tài khoản</span>
+                        <span class="font-bold text-base tracking-wide">HOÀNG ĐỨC THÀNH</span>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-slate-800 p-3.5 rounded-xl border border-slate-700">
+                        <div>
+                            <span class="block text-[11px] text-slate-400">Số tài khoản</span>
+                            <span class="font-mono font-bold text-lg text-white tracking-wider">021184812</span>
+                        </div>
+                        <button onclick="copyText('021184812', 'Đã sao chép số tài khoản VIB!')" class="px-3 py-1.5 bg-slate-700 hover:bg-brand-600 rounded-lg text-xs font-semibold transition-colors flex items-center gap-1.5">
+                            <i class="fa-regular fa-copy"></i> Copy
+                        </button>
+                    </div>
+
+                    <div class="pt-2 flex flex-col gap-3">
+                        <a href="https://zalo.me/0356723537" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-center transition-colors flex items-center justify-center gap-2 shadow-lg">
+                            <i class="fa-solid fa-comment-dots"></i>
+                            Inbox Zalo: 0356723537
+                        </a>
+                        <button onclick="copyText('0356723537', 'Đã sao chép số Zalo!')" class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold transition-colors">
+                            Sao chép số Zalo (0356723537)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-950 text-slate-500 py-8 border-t border-slate-800 text-center text-xs sm:text-sm">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>© 2026 Hoàng Đức Thành. All rights reserved.</p>
+            <p class="mt-1">Đào tạo & Tư vấn Xây kênh TikTok thực chiến từ con số 0.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript xử lý tương tác -->
+    <script>
+        /**
+         * Đóng/mở danh sách lộ trình (Accordion)
+         */
+        function toggleAccordion(id, buttonEl) {
+            const content = document.getElementById(id);
+            const icon = buttonEl.querySelector('i.fa-chevron-down');
+            
+            if (content.classList.contains('open')) {
+                content.classList.remove('open');
+                content.style.maxHeight = '0px';
+                icon.classList.remove('rotate-180');
+            } else {
+                content.classList.add('open');
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        /**
+         * Sao chép text vào clipboard an toàn trong môi trường iFrame
+         */
+        function copyText(text, message) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(message);
+            } catch (err) {
+                showToast('Không thể sao chép, vui lòng copy thủ công.');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        /**
+         * Hiển thị thông báo Toast nhỏ gọn
+         */
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const msgEl = document.getElementById('toast-message');
+            msgEl.textContent = message;
+            
+            toast.classList.remove('hidden');
+            toast.classList.add('flex', 'toast-enter');
+            
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex', 'toast-enter');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
